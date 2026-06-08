@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#2D5A27</color>
+    <color name="primary_dark">#1A3B16</color>
+    <color name="primary_light">#4A7C42</color>
+    <color name="primary_hover">#3D7A35</color>
+
+    <!-- Secondary Colors -->
+    <color name="secondary">#8AAF7A</color>
+    <color name="secondary_light">#B8D4A8</color>
+
+    <!-- Background Colors -->
+    <color name="background">#F5F5F0</color>
+    <color name="background_dark">#1A1A1A</color>
+    <color name="surface">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_hint">#AAAAAA</color>
+
+    <!-- Accent Colors -->
+    <color name="accent">#C8A96E</color>
+    <color name="accent_light">#E8D5A8</color>
+
+    <!-- State Colors -->
+    <color name="error">#B00020</color>
+    <color name="success">#2D5A27</color>
+
+    <!-- Nav Colors -->
+    <color name="nav_background">#FFFFFF</color>
+    <color name="nav_selected">#2D5A27</color>
+    <color name="nav_unselected">#AAAAAA</color>
+
+    <!-- Card Colors -->
+    <color name="card_background">#FFFFFF</color>
+    <color name="divider">#E0E0E0</color>
+
+    <!-- Splash -->
+    <color name="splash_bg">#0D1A0B</color>
+</resources>

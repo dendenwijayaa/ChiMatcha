@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Chi Matcha</string>
+
+    <!-- Login -->
+    <string name="hint_username">Username / Email Address</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="btn_login">Log In</string>
+    <string name="btn_register">Register!</string>
+    <string name="link_register">Don\'t have an account? Sign Up</string>
+    <string name="link_login">Already have an account? Login</string>
+    <string name="forgot_password">Forgot Your Password?</string>
+
+    <!-- Validation -->
+    <string name="error_username_empty">Username must be filled</string>
+    <string name="error_username_length">Username must be greater than 6 characters</string>
+    <string name="error_password_empty">Password must be filled</string>
+    <string name="error_confirm_empty">Confirm password must be filled</string>
+    <string name="error_password_mismatch">Password and Confirm Password must be the same</string>
+    <string name="error_quantity_empty">Quantity must be filled and not 0</string>
+
+    <!-- Home -->
+    <string name="welcome_message">Welcome, %1$s!</string>
+    <string name="search_hint">Search drink...</string>
+
+    <!-- Nav -->
+    <string name="nav_home">Home</string>
+    <string name="nav_items">Items</string>
+    <string name="nav_branch">Branch</string>
+    <string name="nav_logout">Log Out</string>
+
+    <!-- Item Detail -->
+    <string name="hint_quantity">Quantity</string>
+    <string name="hint_notes">Notes (Optional)</string>
+    <string name="btn_add">Add</string>
+    <string name="label_preparation">Preparation Method</string>
+    <string name="label_milk_options">Milk Options</string>
+    <string name="label_ice_level">Ice Level</string>
+    <string name="label_sweet_level">Sweet Level</string>
+
+    <!-- Dialog -->
+    <string name="dialog_order_title">Order Confirmed!</string>
+    <string name="dialog_order_message">A confirmation email has been sent to your email address.</string>
+    <string name="dialog_error_title">Error</string>
+    <string name="dialog_ok">OK</string>
+    <string name="dialog_logout_title">Log Out</string>
+    <string name="dialog_logout_message">Are you sure you want to log out?</string>
+    <string name="dialog_cancel">Cancel</string>
+
+    <!-- Branch -->
+    <string name="label_maps_location">Maps Location</string>
+    <string name="label_opening_hours">Opening Hours</string>
+</resources>
